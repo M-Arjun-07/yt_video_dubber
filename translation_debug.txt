@@ -1,0 +1,234 @@
+====================================================
+
+Sentence ID: 0
+
+Timestamp:
+00:00:00.00 --> 00:00:30.00
+
+Original:
+आप इन चीज़ों का असली परपस नहीं जानते थी, कैसे ये फल को बस सामने रखने से आप सुबर जल्दी उट सकते हो, आप ये सब दोस्त बात कर रहे हैं, और आप चुप रहते हो, तो आपका जल्दी ऊपर का टिकेट कटने आला हैं, लेकिन वो कैसे, और ये सब चीज�
+
+Translation:
+You didn't know the real purpose of these things, how just putting this fruit in front of you could get you up so fast, you're talking to all these friends, and you keep quiet, so you've got to get your tickets up early, but how, and all that stuff.
+
+====================================================
+
+Sentence ID: 1
+
+Timestamp:
+00:00:30.00 --> 00:01:00.00
+
+Original:
+का आइकन होता है, उसे असल में इडियो लोकेटर कहते हैं, मतलब इंगलिश में हर एक चीज का नाम है, चीज़ों का काम कर सकते हैं, आपकी जीब, चाह या कुछ गरम चीज़ पीते हुए तो जरूर जली होगी, लेकिन तंग पल थोड़ा शीनी रखने से आपकी ठीक हो स
+
+Translation:
+There's an icon of, it's actually called an idio locator, which is the name of everything in English, things can work, your tongue will definitely burn while drinking tea or something hot, but keeping a little cool in a tense moment will help you.
+
+====================================================
+
+Sentence ID: 2
+
+Timestamp:
+00:01:00.00 --> 00:01:30.00
+
+Original:
+फोटो क्लिक करवाते हैं, स्मायल करते हैं, कैसे एक एड सब्किये लाइफ चेंज करते हैं, दुनिया में जितने भी फ्रेंच फ्राइज उकते हैं, आपको क्या लगता है, यह अलग-अलग डिशीज में यूज होंगे, शौकिंग बात यह है, कि दुनिया में जितने भी �
+
+Translation:
+Clicking photos, smiling, how an ad changes everyone's life, how many french fries do you think you cook in the world?
+
+====================================================
+
+Sentence ID: 3
+
+Timestamp:
+00:01:30.00 --> 00:02:00.00
+
+Original:
+एल वर्ड में भी बहुत ज्यादा क्राइम लगने लगता हैं, मनलब जितना होता नहीं, उससे भी ज्यादा वो यह समझते हैं, कि क्राइम बाहर बहुत ज्यादा हैं, भाई मैं पहले बहुत देखता था, साइड से काल जाती थी, तो लगता था मुझे किटनाप कर लेगी
+
+Translation:
+L word also starts getting a lot of crimes, not as much as Manalab, more than that they understand that crimes are very much outside, brother I used to see a lot earlier, call me from the side, then it seemed that I would get caught.
+
+====================================================
+
+Sentence ID: 4
+
+Timestamp:
+00:02:00.00 --> 00:02:30.00
+
+Original:
+नहीं रहा है, यह वीडियो देखने के बाद आपका ट्वेन में ट्रावल करने का वन ना करें, कि इस वीडियो में आप देख सकते हो, ट्वेन कंड़क्टर को कहसा व्यू दिखता हैं, वो भी रात में, अब सुचो, एतनी ते स्पिड में साइड सी कुछ आ जाया चानल से
+
+Translation:
+Nahin raha hai, after watching this video don't make a habit of travelling in your tween, that in this video you can see, the tween conductor is seen saying view, that too at night, now think, itni te speed mein side se kuch aa jaya channel se.
+
+====================================================
+
+Sentence ID: 5
+
+Timestamp:
+00:02:30.00 --> 00:03:00.00
+
+Original:
+विवेक भाई सुखे मोमोजी घटकने लगे, जिसके वज़े से मैदा विवेक के गले में अटक गया, और जब उसे डॉक्टर के पास ले जाया गया, तो डॉक्टर को विवेक की परिशानी समझने में पहुत टाइम लग गया, क्योंकि विवेक भाई इंट्रवर्ट है, �
+
+Translation:
+Vivek's brother Sukhe started eating momoji, due to which maida got stuck in Vivek's throat, and when he was taken to the doctor, it took a long time for the doctor to think of Vivek as a prostitute, because Vivek is an introvert.
+
+====================================================
+
+Sentence ID: 6
+
+Timestamp:
+00:03:00.00 --> 00:03:30.00
+
+Original:
+आप देख सकते हो, जो दिखने में बहुत सिंपल लग रहा है, लेकिन जैसे ही इसके उपर का आप इसका क्याप रखते हो, तो यह अपने आप बंद हो जाता है, जो देखने में बहुत ज्यादा साटिस्फाइंग लगता है, निमर फोटेन, यह प्रैंक सब इंफ्लूएं
+
+Translation:
+You can see, which looks very simple, but as soon as you place its cap on top of it, it automatically closes, which is very satisfying to see.
+
+====================================================
+
+Sentence ID: 7
+
+Timestamp:
+00:03:30.00 --> 00:04:00.00
+
+Original:
+लोग 645 डॉलर में खरीद रहे थे, लेकिन जब उन्हें बताया गया है, यह सारे शूस पेल से मंगवाया गया थे, तो सबके टोते उड़ गया, निमर थर्टेन, आपके डेबिट कार्ट से स्कैम हो रहा है, और आपको पता भी नहीं चला, इस विड़ा में आप देख सकत
+
+Translation:
+People were buying for $645, but when they're told, all these shoes were ordered from Pell's, it's all blown up, Nimer Thirten, your debit card is getting scammed, and you didn't even notice, you can see in this video.
+
+====================================================
+
+Sentence ID: 8
+
+Timestamp:
+00:04:00.00 --> 00:04:30.00
+
+Original:
+करें और किसी ट्रस्टर जगह पर ही अपना कार्ट स्वाइब करें, अगर आपको लगता है कि इस दुनिया में सबसे वाल्यूबल क्रॉप कोई महंगा फ्रूट है, तो आप गलत हो, क्योंकि इस दुनिया के सबसे वाल्यूबल क्रॉप स्वीट पोटाटो है, वही जिसे �
+
+Translation:
+Do it and swipe your cart at a truster place, if you think the most valuable crop in this world is an expensive fruit, you are wrong, because the world's most precious crop is the sweet potato, the same one that has to be harvested.
+
+====================================================
+
+Sentence ID: 9
+
+Timestamp:
+00:04:30.00 --> 00:05:00.00
+
+Original:
+वाल्मार्ट सिर्फ 2.6% को मैं आप कहा करें भई पढ़ना लिगना चोड़कर सेल्समेन मन जा, जापान की यह चीज़ ड्रिंक करने वालों को जान से भी ज्यादा पसंद आएगी, क्योंकि जापान में अगर आप ड्रंक हो और पुलिस से लड़ाई कर रहे हो, तो बड़
+
+Translation:
+Walmart just told 2.6% of you to read Ligna and think like a salesman, this thing in Japan will be loved by drinkers more than life, because in Japan, if you're drunk and fighting with the police, it's great.
+
+====================================================
+
+Sentence ID: 10
+
+Timestamp:
+00:05:00.00 --> 00:05:30.00
+
+Original:
+इस दुनिया में ऐसे भी सॉंग है, जिससे सुनते ही लोगों के दिमाग पर इतना फरक पड़ता है, कि उन्होंने आत्महत्याई कर ली, लेकिन इस दुनिया में कुछ ऐसे भी लोग है, जिने म्यूजिक से कुछ फरक ही नहीं पड़ता, मतलब आपके साथ भी ऐसा एक बा
+
+Translation:
+There are such songs in this world, which make such a difference to people's minds as soon as they hear it, that they commit suicide, but there are some people in the world, whose music does not make any difference, meaning there is such a thing with you too.
+
+====================================================
+
+Sentence ID: 11
+
+Timestamp:
+00:05:30.00 --> 00:06:00.00
+
+Original:
+इतनी मस चीज़ें को कौन ही बताएगा, इसलिए चैनल को सब्सक्राइब करना तो बनता ही है, इलॉन मस्क, जेफ वेजॉस और बहुत सारे बिलियनेस को एक ही चीज का डर है, वो है मौत का, लेकिन ये मिंड़क मौत को छुके ठक से वापिस आ सकता है, वुड़ फ्रॉक
+
+Translation:
+Who will tell so many things, so subscribing to the channel is bound to happen, Elon Musk, Jeff Vejos and a lot of billionaires fear the same thing, that is death, but this miner can come back from the brink of death, Wood frock.
+
+====================================================
+
+Sentence ID: 12
+
+Timestamp:
+00:06:00.00 --> 00:06:30.00
+
+Original:
+इसलिए वो आपको स्नोबॉल्स पर कुछाते हैं, बिल्कुल जैसे कार्ठोन में बनाते हैं, इमेजिन करो, आप एक वेडिंग फोटोग्राफर हो, और पूरा फोटो शूट हो चुका है, और जब आप खाना खाने जा रहे हो, तो आपको खाना देने से ही मना कर दे, तो �
+
+Translation:
+So they throw you at snowballs, just like they do in a carton, imagine you're a wedding photographer, and the whole photo shoot is done, and when you go out to eat, they just refuse to give you food.
+
+====================================================
+
+Sentence ID: 13
+
+Timestamp:
+00:06:30.00 --> 00:07:00.00
+
+Original:
+होते हैं, वहाँ बई, क्या आपकी फैमिली से भी कोई हावर्ड में पड़ा है, कमें जरूर बताना, डेली लाइफ के ऐसे बहुत चीज़ें होती हैं, जो आप एक्चले में जानते हैं, कि वो बनते कैसे हैं, जैसे की पास्ता, मुशले हर किसी के घर में यूज होता है, ल
+
+Translation:
+It happens, there's a sister, is someone from your family also lying in Harvard, you must tell me, there are many things of daily life, which you know in fact, how they are made, like pasta, mushrooms are used in everyone's house, etc.
+
+====================================================
+
+Sentence ID: 14
+
+Timestamp:
+00:07:00.00 --> 00:07:30.00
+
+Original:
+इसे पहले सूटकेस पैक करते हो, लेकिन इने कुछ इस तरह से बनाया जाता है, जिसमे पहले प्लास्टिक में हवा भरी जाती है, फिर निकाली जाती है, यह देखर आपकी किशमिश खाने का बिल्कुल मनने करेगा, कि इस वीडियो में आप देख सकती हो, कैसे अंगूर क
+
+Translation:
+It's like packing a suitcase first, but it's made in such a way that the air is first filled in the plastic, then removed, seeing that your raisins will absolutely love to eat, as you can see in this video, how the grapes are cooked.
+
+====================================================
+
+Sentence ID: 15
+
+Timestamp:
+00:07:30.00 --> 00:08:00.00
+
+Original:
+पाट करो, उनके उपर केमिकल डालते हैं, और आपके घर भीस दिया जाता है, नेमर वाण, वाश्रूम के नीचे यह बड़े गाप तो आपने देखे होंगे, लेकिन यह किसी डिजाइन के ओजसे नहीं, बलकि इसके पीछे बहुत बढ़ी वाज़ा है, इसलिए छोड़ा
+
+Translation:
+Patch them up, put chemicals on them, and your house is soaked, Nemer Wan, you may have seen this big gap under the washroom, but it's not by any design, but there's a lot of money behind it, so leave it.
+
+====================================================
+
+Sentence ID: 16
+
+Timestamp:
+00:08:00.00 --> 00:08:30.00
+
+Original:
+आपको आपको आपको आज ही पता चली तो वीडियो को लाइक जरूर कर देना, और यह बुसकेट में आप भी जो सरकल्स के उपर दो लाइन्स देखते हो, वो सिर्फ डिजाइन नहीं, बलकि यह नभिस को लोगों है, जिसका मतलब यूरोप में कॉलिटी माना चाहता है, क
+
+Translation:
+If you found yourself today, be sure to like the video, and it's not just the design of the two lines above the circles that you also see in the basket, but it is the people of Nabis who want to be considered a quality in Europe.
+
+====================================================
+
+Sentence ID: 17
+
+Timestamp:
+00:08:30.00 --> 00:08:54.47
+
+Original:
+असल में क्या होता है, कैसे आप इस किताब को पड़कर अपने हाइट बढ़ा सकते हो, और इस महिने के 4 जुलाई को ऐसा क्या हुआ था, जो आज तक पूरे हिस्ट्री में नहीं हुआ है, भाई ये वीडियो बहुत मसेतार है, तो इसे अभी दबाओ, और हाँ, ये वीडि
+
+Translation:
+What actually happens, how you can increase your height by reading this book, and what happened on the 4th of July of this month, which has not happened in the whole history till today, brother this video is very funny, so press it now, and yes, this video
+
